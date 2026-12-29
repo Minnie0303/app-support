@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Account and data deletion for Reciplume, by Peasuke">
+<title>Account and data deletion | Reciplume</title>
+<style>
+:root {color-scheme:light;--ink:#203c31;--green:#215543;--muted:#52675e;--border:#e2e5dc;--paper:#f8f7ef;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:#215543;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #497c62;outline-offset:4px}
+header{background:white;border-bottom:1px solid var(--border)}
+.top{max-width:880px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-size:1.35rem;font-weight:750;text-decoration:none;letter-spacing:-.03em}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.95rem}
+nav a{text-decoration:none}
+main{max-width:880px;margin:32px auto 60px;padding:0 20px}
+article{background:var(--white);border:1px solid var(--border);border-radius:22px;padding:clamp(22px,5vw,48px)}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.13;letter-spacing:-.04em;margin:0 0 14px}
+h2{font-size:1.25rem;margin:32px 0 8px;line-height:1.4}
+p{margin:0 0 15px}
+ul,ol{padding-left:1.45em;margin:8px 0 18px}
+li{margin:6px 0}
+.meta{color:var(--muted);font-size:.93rem;margin:0 0 22px}
+.callout{background:#eaf1e8;padding:16px 18px;border-radius:12px;margin:16px 0 22px}
+.action{display:inline-block;background:var(--green);color:white;text-decoration:none;font-weight:650;border-radius:32px;padding:10px 19px;margin:5px 0 16px}
+section[lang=ja]{border-top:1px solid var(--border);padding-top:36px;margin-top:36px;scroll-margin-top:24px}
+section[lang=ja] h1{letter-spacing:0}
+footer{max-width:880px;margin:0 auto;padding:0 24px 28px;color:var(--muted);font-size:.95rem}
+@media(max-width:480px){main{margin:18px auto 30px;padding:0 12px}.top{padding:14px 16px;gap:8px}nav{gap:10px}}
+</style></head>
+<body>
+<header><div class="top"><a class="brand" href="reciplume.html">Reciplume</a>
+<nav aria-label="Support navigation"><a href="reciplume-privacy.html">Privacy</a><a href="reciplume-delete.html">Delete data</a><a href="reciplume-terms.html">Terms</a><a href="#ja" lang="ja">日本語</a></nav></div></header>
+<main><article><section lang="en" id="en">
+<h1>Delete your account and data</h1>
+<p class="meta">Reciplume by Peasuke · Account deletion support</p>
+<div class="callout">You control your recipe data. Reciplume stores it on your device and, if connected, in your own Google Drive. Deleting a Reciplume account does not delete your Google account.</div>
+<h2>Delete from the app</h2>
+<ol>
+<li>If you want to keep a copy, export a backup from Settings first. Close Reciplume on other devices before deleting.</li>
+<li>Open Reciplume → Settings. If necessary, sign in to the Google account you want to remove.</li>
+<li>Under Delete library, choose <strong>Delete account and data</strong>. Read the prompts, type DELETE when asked and confirm the final prompt.</li>
+<li>Keep an internet connection until deletion finishes. If interrupted, use Retry deletion. The app removes account data from its Drive area, clears the account profile on this device and signs out. If asked, also remove the Google connection using the link below.</li>
+<li>Clear any cached Reciplume data on other devices before signing in again, since an unsynced local copy can be uploaded again. Back up any unrelated local libraries before clearing app storage.</li>
+</ol>
+<p>To delete just the library and keep using the same account, use <strong>Delete all data</strong> in Settings. Guest users can use the same option to erase their local library.</p>
+<h2>Delete without the app</h2>
+<p>You do not need to reinstall Reciplume to delete the cloud data.</p>
+<ol>
+<li>Close Reciplume on other devices so that it cannot sync during deletion. On a computer, open <a href="https://drive.google.com/">Google Drive</a> and sign in to the correct Google account.</li>
+<li>Open the gear icon → Settings → Manage apps. Find Reciplume. Use Options → Delete hidden app data and confirm if that option is available. You can also remove the app's Drive connection.</li>
+<li>Open your <a href="https://myaccount.google.com/connections">Google account's third-party connections</a>. Select Reciplume and remove its access, if it is still listed.</li>
+<li>To remove any copies on a device, use Android Settings → Apps → Reciplume → Storage &amp; cache → Clear storage or delete the app and its data. Clearing storage affects all Reciplume libraries on that device. Delete any separate exported backups or shares you no longer need.</li>
+</ol>
+<p>For Google's instructions, see <a href="https://support.google.com/drive/answer/6374270">Manage your Google Drive storage</a>.</p>
+<h2>What is deleted?</h2>
+<p>Account deletion removes the selected profile's recipes, attachments, notes, tags, ratings, cooking history, collections, shopping lists and its cloud records, including archived and recently deleted content. It does not remove your unrelated Google Drive files, original photos or videos in your gallery, other apps' content, or backup files you exported. Android or Google may also retain copies according to your device-backup settings and Google's policies. You can manage those separately.</p>
+<p>Deletion from the app takes effect when the app confirms completion. Deletion through Google Drive takes effect when Google confirms removal. Separately stored copies and support emails are not automatically erased. If you want us to delete support correspondence or need assistance with the process, contact us below.</p>
+<h2>Request deletion help</h2>
+<p>Reciplume has no central account or recipe database operated by Peasuke, so support has no mechanism to directly access or delete the contents of your private Drive. We can guide you through deletion and help with support information we hold. Please tell us that your request concerns Reciplume and describe what remains. Never send your Google password or access tokens.</p>
+<a class="action" href="mailto:minniepeasuke@gmail.com?subject=Reciplume%20account%20and%20data%20deletion">Request account and data deletion help</a>
+<p><a href="reciplume-privacy.html">Read the privacy policy</a></p>
+</section>
+<section lang="ja" id="ja">
+<h1>アカウントとデータの削除</h1>
+<p class="meta">Reciplume（開発者：Peasuke）</p>
+<div class="callout">レシピはお客様の端末と、連携時はお客様自身のGoogle Driveに保存されます。Reciplumeアカウントを削除してもGoogleアカウント自体は削除されません。</div>
+<h2>アプリから削除する方法</h2>
+<ol><li>必要な場合は設定からバックアップを書き出してください。他の端末のReciplumeを閉じてから削除してください。</li><li>Reciplumeの設定を開きます。削除するGoogleアカウントでログインします。</li><li>「ライブラリを削除」内の<strong>「アカウントとデータを削除」</strong>を選択します。確認画面を読み、DELETEと入力して最後の確認を行います。</li><li>完了まではインターネット接続を維持してください。中断された場合は削除を再試行します。端末内のアカウント情報とDriveの専用データを削除し、ログアウトします。必要に応じて下記のGoogle連携解除も行ってください。</li><li>他の端末の未同期データが再アップロードされることがあります。再ログイン前に他の端末に残るコピーを削除してください。他のライブラリも端末にある場合は事前にバックアップを取ってください。</li></ol>
+<p>アカウントを維持してライブラリのみ削除する場合、またはゲスト利用の場合は、設定の「すべてのデータを削除」を使用してください。</p>
+<h2>アプリを使わずに削除する方法</h2>
+<p>クラウド上のデータの削除に、アプリの再インストールは不要です。</p>
+<ol><li>他の端末のReciplumeを閉じ、パソコンで <a href="https://drive.google.com/">Google Drive</a> を開いて対象アカウントでログインします。</li><li>設定（歯車）→ 設定 → アプリの管理からReciplumeを探し、オプションの「非表示のアプリデータを削除」がある場合は選択して確定します。Driveの連携も解除できます。</li><li><a href="https://myaccount.google.com/connections">Googleアカウントのサードパーティとの接続</a>で、Reciplumeが残っている場合はアクセス権を削除します。</li><li>各端末のAndroid設定 → アプリ → Reciplume → ストレージとキャッシュ → ストレージを消去するか、アプリとそのデータを削除します。ストレージを消去すると、その端末の他のReciplumeライブラリも削除されます。不要な書き出し済みバックアップや共有ファイルも別途削除してください。</li></ol>
+<p>詳細はGoogleの<a href="https://support.google.com/drive/answer/6374270?hl=ja">ストレージ管理の説明</a>をご確認ください。</p>
+<h2>削除されるデータと残るデータ</h2>
+<p>対象アカウントのレシピ、添付ファイル、メモ、タグ、評価、調理履歴、コレクション、買い物リスト、クラウド内の記録（アーカイブや最近削除したデータを含む）が削除されます。通常のGoogle Driveファイル、元の写真・動画、他のアプリのデータ、書き出したバックアップは削除されません。AndroidやGoogleのバックアップについては各サービスの設定をご確認ください。</p>
+<p>アプリまたはGoogle Driveで削除の完了が確認されると削除が反映されます。別の場所に保存したコピーやお問い合わせメールは自動で削除されません。お問い合わせ情報の削除や手順に関するご相談は下記からご連絡ください。</p>
+<h2>削除に関するお問い合わせ</h2>
+<p>Peasukeは中央アカウントサーバーやレシピデータベースを運営していません。お客様の個人のDriveデータに直接アクセスしたり削除したりする仕組みはありませんが、削除方法やサポート情報の削除についてご案内します。Reciplumeに関するご相談であることと、削除したい情報をお知らせください。パスワードやアクセストークンは送信しないでください。</p>
+<a class="action" href="mailto:minniepeasuke@gmail.com?subject=Reciplume%20account%20and%20data%20deletion">削除に関する問い合わせ</a>
+<p><a href="reciplume-privacy.html#ja">プライバシーポリシー</a></p>
+<p><a href="#en" lang="en">English</a></p></section></article></main>
+<footer>Reciplume · Peasuke · <a href="mailto:minniepeasuke@gmail.com">minniepeasuke@gmail.com</a></footer>
+</body></html>
